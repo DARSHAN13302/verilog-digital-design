@@ -19,3 +19,9 @@ Desktop.ini
 # Editor files
 *.vscode/
 .idea/
+
+# Additional safety
+*.log
+*.swp
+*.bak
+*.orig
