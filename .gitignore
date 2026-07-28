@@ -1,0 +1,21 @@
+# Simulation artifacts (generated files)
+*.vvp
+*.vcd
+*.lxt
+*.lxt2
+*.fst
+
+# Waveform screenshots (optional - keep if small)
+# Uncomment if you DON'T want images:
+# *.png
+# *.jpg
+
+# OS files
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# Editor files
+*.vscode/
+.idea/
