@@ -2,7 +2,7 @@
 
 
 
-\*\*Author:\*\* Your Name  
+\*\*Author:\*\* DARSHHAN S S  
 
 \*\*Tools:\*\* Icarus Verilog 12.0, GTKWave 3.3  
 
